@@ -757,8 +757,8 @@ github.com/openmcp-project/landscaper/legacy-component-cli v1.4.4 h1:ALovTVy7PRw
 github.com/openmcp-project/landscaper/legacy-component-cli v1.4.4/go.mod h1:87l/w8ydcboLK3A4QTd1zEIAgVtVX6+J8+oVBox3teM=
 github.com/openmcp-project/landscaper/legacy-component-spec/bindings-go v1.4.6 h1:F5hYe+KNZjYFUFIP+w7OK/NJwazl7U8ke+Vq0cGTmiQ=
 github.com/openmcp-project/landscaper/legacy-component-spec/bindings-go v1.4.6/go.mod h1:DbQQMMPA5gQacczRi2mH8h3zi0CiqR7gAOlrZipX924=
-github.com/openmcp-project/landscapercli v1.1.5 h1:05GG7p9BbJmSanuEWegjte4Odxjju3UMeKUkC5TIYBk=
-github.com/openmcp-project/landscapercli v1.1.5/go.mod h1:NhHBksKOHNm/hKh3VPDMSU24EaaVuegAluugzKZ3uUw=
+github.com/openmcp-project/landscapercli v1.1.6 h1:GgImhbiu/r4XkF3A3BiXzq0gw12qbHFR2FhFH8ZCRjg=
+github.com/openmcp-project/landscapercli v1.1.6/go.mod h1:xSOSq83ndCC16Evlg9ahpWM1jsXj5S8uMJsjQ3Kpu0w=
 github.com/pborman/getopt v0.0.0-20170112200414-7148bc3a4c30/go.mod h1:85jBQOZwpVEaDAr341tbn15RS4fCAsIst0qp7i8ex1o=
 github.com/pborman/uuid v1.2.1 h1:+ZZIw58t/ozdjRaXh/3awHfmWRbzYxJoAdNJxe/3pvw=
 github.com/pborman/uuid v1.2.1/go.mod h1:X/NO0urCmaxf9VXbdlT7C2Yzkj2IKimNn4k+gtPdI/k=
