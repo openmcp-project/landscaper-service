@@ -97,7 +97,7 @@ CODE_GEN_VERSION ?= $(shell  $(REPO_ROOT)/hack/extract-module-version.sh k8s.io/
 # renovate: datasource=github-releases depName=kubernetes-sigs/controller-tools
 CONTROLLER_TOOLS_VERSION ?= v0.23.0
 # renovate: datasource=github-releases depName=open-component-model/open-component-model
-OCM_VERSION ?= v0.25.0
+OCM_VERSION ?= v0.26.0
 OCM_OS ?= $(shell uname -s | tr '[:upper:]' '[:lower:]')
 OCM_ARCH ?= $(shell uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')
 
