@@ -17,7 +17,7 @@ require (
 replace github.com/openmcp-project/landscaper-service => ../
 
 // The repository renamed from ThalesIgnite (and later ThalesGroup) to eclipse-keypont because the project was donated to the Eclipse Foundation.
-replace github.com/ThalesIgnite/crypto11 => github.com/eclipse-keypont/crypto11 v1.6.8
+replace github.com/ThalesIgnite/crypto11 => github.com/eclipse-keypont/crypto11/v2 v2.0.0
 
 exclude github.com/imdario/mergo v1.0.0
 
@@ -120,6 +120,8 @@ require (
 	github.com/dustin/go-humanize v1.0.1 // indirect
 	github.com/dylibso/observe-sdk/go v0.0.0-20240819160327-2d926c5d788a // indirect
 	github.com/ebitengine/purego v0.11.1 // indirect
+	github.com/eclipse-keypont/crypto11/v2 v2.0.2 // indirect
+	github.com/eclipse-keypont/pkcs11-go v1.4.2 // indirect
 	github.com/elliotchance/orderedmap v1.8.0 // indirect
 	github.com/emicklei/go-restful/v3 v3.13.0 // indirect
 	github.com/emirpasic/gods v1.18.1 // indirect
@@ -354,7 +356,7 @@ require (
 	k8s.io/cli-runtime v0.37.1 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260821135717-be32def86098 // indirect
-	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab // indirect
+	k8s.io/utils v0.0.0-20261203222508-229abab9d2c4 // indirect
 	ocm.software/ocm v0.53.0 // indirect
 	oras.land/oras-go/v2 v2.6.2 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
