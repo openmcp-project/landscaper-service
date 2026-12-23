@@ -17,7 +17,7 @@ require (
 replace github.com/openmcp-project/landscaper-service => ../
 
 // The repository renamed from ThalesIgnite (and later ThalesGroup) to eclipse-keypont because the project was donated to the Eclipse Foundation.
-replace github.com/ThalesIgnite/crypto11 => github.com/eclipse-keypont/crypto11 v1.6.8
+replace github.com/ThalesIgnite/crypto11 => github.com/eclipse-keypont/crypto11/v2 v2.0.4
 
 exclude github.com/imdario/mergo v1.0.0
 
